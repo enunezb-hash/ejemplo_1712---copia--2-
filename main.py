@@ -121,5 +121,9 @@ def eliminar_usuario(id: int):
 #Ola bola
 #se logro muchachos se pudoooooooooooo
 #127
-# cola
+#<<<<<<< HEAD
+#
 
+#=======
+#Que fueeee
+#>>>>>>> 058417c3ba27bbf40ec7e1fa8858c9ff9c424b04
