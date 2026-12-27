@@ -127,3 +127,4 @@ def eliminar_usuario(id: int):
 #=======
 #Que fueeee
 #>>>>>>> 058417c3ba27bbf40ec7e1fa8858c9ff9c424b04
+# se pudo?
